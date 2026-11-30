@@ -9,6 +9,38 @@
     "imageUrl": "https://raw.githubusercontent.com/metatube-community/jellyfin-plugin-metatube/main/Jellyfin.Plugin.MetaTube/thumb.png",
     "versions": [
       {
+        "checksum": "b4b19f9e092591edb23d21e23caa8216",
+        "changelog": "Auto Released by Actions",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/metatube-community/jellyfin-plugin-metatube/releases/download/v2026.1128.2345.0/Jellyfin.MetaTube@v2026.1128.2345.0.zip",
+        "timestamp": "2026-11-28T23:46:39Z",
+        "version": "2026.1128.2345.0"
+      },
+      {
+        "checksum": "701d77bde62a2c4053652e26cc06a866",
+        "changelog": "Auto Released by Actions",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/metatube-community/jellyfin-plugin-metatube/releases/download/v2026.1128.2300.0/Jellyfin.MetaTube@v2026.1128.2300.0.zip",
+        "timestamp": "2026-11-28T23:01:20Z",
+        "version": "2026.1128.2300.0"
+      },
+      {
+        "checksum": "db263d4c002392473f4691c6121bf820",
+        "changelog": "Auto Released by Actions",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/metatube-community/jellyfin-plugin-metatube/releases/download/v2026.1128.520.0/Jellyfin.MetaTube@v2026.1128.520.0.zip",
+        "timestamp": "2026-11-28T05:20:38Z",
+        "version": "2026.1128.520.0"
+      },
+      {
+        "checksum": "5f95dda6c8080b91f00e3a760ea4052a",
+        "changelog": "Auto Released by Actions",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/metatube-community/jellyfin-plugin-metatube/releases/download/v2026.1128.500.0/Jellyfin.MetaTube@v2026.1128.500.0.zip",
+        "timestamp": "2026-11-28T05:00:51Z",
+        "version": "2026.1128.500.0"
+      },
+      {
         "checksum": "3ca56b00fa6e52106a0db7848ec0f20c",
         "changelog": "Auto Released by Actions",
         "targetAbi": "10.11.0.0",
@@ -276,6 +308,14 @@
     "category": "Metadata",
     "imageUrl": "https://github.com/cxfksword/jellyfin-plugin-metashark/raw/main/doc/logo.png",
     "versions": [
+      {
+        "version": "2.3.11.0",
+        "changelog": "修复图片代理 SSRF 安全漏洞\n补充 AGENTS.md 测试与开发规范",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/cxfksword/jellyfin-plugin-metashark/releases/download/v2.3.11/metashark_2.3.11.0.zip",
+        "checksum": "d6efa6e1aa63d326497468d30da6c8dc",
+        "timestamp": "2026-11-23T14:11:33"
+      },
       {
         "version": "2.3.10.0",
         "changelog": "豆瓣标题精确匹配时允许一年误差",
